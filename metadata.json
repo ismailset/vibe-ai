@@ -1,0 +1,6 @@
+{
+  "name": "AI Mind Mapper",
+  "description": "An interactive, infinite mind-mapper that uses Gemini to visually expand, explore, and deep-dive into any topic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
